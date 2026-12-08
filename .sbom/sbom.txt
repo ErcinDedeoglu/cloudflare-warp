@@ -233,7 +233,7 @@ libelf1t64                                     0.190-1.1ubuntu0.2               
 libenchant-2-2                                 2.3.3-2build2                             deb          
 libepoxy0                                      1.5.10-1build1                            deb          
 libevdev2                                      1.13.1+dfsg-1build1                       deb          
-libexpat1                                      2.6.1-2ubuntu0.8                          deb          
+libexpat1                                      2.6.1-2ubuntu0.9                          deb          
 libext2fs2t64                                  1.47.0-2.4~exp1ubuntu4.1                  deb          
 libfdisk1                                      2.39.3-9ubuntu6.7                         deb          
 libffi8                                        3.4.6-1build1                             deb          
@@ -266,13 +266,13 @@ libgstreamer1.0-0                              1.24.2-1ubuntu0.2                
 libgtk-3-0t64                                  3.24.41-4ubuntu1.3                        deb          
 libgtk-3-common                                3.24.41-4ubuntu1.3                        deb          
 libgudev-1.0-0                                 1:238-5ubuntu1                            deb          
-libharfbuzz-icu0                               8.3.0-2build2                             deb          
-libharfbuzz0b                                  8.3.0-2build2                             deb          
+libharfbuzz-icu0                               8.3.0-2ubuntu0.1                          deb          
+libharfbuzz0b                                  8.3.0-2ubuntu0.1                          deb          
 libhogweed6t64                                 3.9.1-2.2build1.1                         deb          
 libhunspell-1.7-0                              1.7.2+really1.7.2-10build3                deb          
 libhyphen0                                     2.8.8-7build3                             deb          
 libibverbs1                                    50.0-2ubuntu0.2                           deb          
-libicu74                                       74.2-1ubuntu3.2                           deb          
+libicu74                                       74.2-1ubuntu3.3                           deb          
 libidn2-0                                      2.3.7-2build1.1                           deb          
 libiec61883-0                                  1.2.0-6build1                             deb          
 libjansson4                                    2.14-2build2                              deb          
@@ -366,8 +366,8 @@ libssl3t64                                     3.0.13-0ubuntu3.18               
 libstdc++6                                     14.2.0-4ubuntu2~24.04.1                   deb          
 libsystemd-shared                              255.4-1ubuntu8.19                         deb          
 libsystemd0                                    255.4-1ubuntu8.19                         deb          
-libtag1v5                                      1.13.1-1build1                            deb          
-libtag1v5-vanilla                              1.13.1-1build1                            deb          
+libtag1v5                                      1.13.1-1ubuntu0.1                         deb          
+libtag1v5-vanilla                              1.13.1-1ubuntu0.1                         deb          
 libtasn1-6                                     4.19.0-3ubuntu0.24.04.2                   deb          
 libtext-iconv-perl                             1.7-8build3                               deb          
 libthai-data                                   0.1.29-2build1                            deb          
@@ -439,6 +439,7 @@ libxtst6                                       2:1.2.3-1.1ubuntu0.1             
 libxxf86vm1                                    1:1.1.4-1build4                           deb          
 libxxhash0                                     0.8.2-2build1                             deb          
 libzstd1                                       1.5.5+dfsg2-2build1.1                     deb          
+libzstd1                                       1.5.5+dfsg2-2ubuntu0.1                    deb          
 login                                          1:4.13+dfsg1-4ubuntu3.2                   deb          
 logsave                                        1.47.0-2.4~exp1ubuntu4.1                  deb          
 lsb-release                                    12.0-2                                    deb          
