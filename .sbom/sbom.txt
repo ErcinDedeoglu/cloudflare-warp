@@ -153,7 +153,7 @@ gpgv                                           2.4.4-2ubuntu17.6                
 grep                                           3.11-4build1                              deb          
 gsettings-desktop-schemas                      46.1-0ubuntu1                             deb          
 gstreamer1.0-plugins-base                      1.24.2-1ubuntu0.8                         deb          
-gstreamer1.0-plugins-good                      1.24.2-1ubuntu1.10                        deb          
+gstreamer1.0-plugins-good                      1.24.2-1ubuntu1.11                        deb          
 gtk-update-icon-cache                          3.24.41-4ubuntu1.3                        deb          
 gvisor.dev/gvisor                              v0.0.0-20250523182742-eede7a881b20        go-module    
 gzip                                           1.12-1ubuntu3.2                           deb          
@@ -209,7 +209,7 @@ libcolord2                                     1.4.7-1build2                    
 libcom-err2                                    1.47.0-2.4~exp1ubuntu4.1                  deb          
 libcrypt1                                      1:4.4.36-4build1                          deb          
 libcryptsetup12                                2:2.7.0-1ubuntu4.2                        deb          
-libcups2t64                                    2.4.7-1.2ubuntu7.14                       deb          
+libcups2t64                                    2.4.7-1.2ubuntu7.16                       deb          
 libcurl3t64-gnutls                             8.5.0-2ubuntu10.16                        deb          
 libcurl4t64                                    8.5.0-2ubuntu10.16                        deb          
 libdatrie1                                     0.2.13-3build1                            deb          
@@ -263,7 +263,7 @@ libgraphite2-3                                 1.3.14-2ubuntu0.24.04.1          
 libgssapi-krb5-2                               1.20.1-6ubuntu2.12                        deb          
 libgstreamer-gl1.0-0                           1.24.2-1ubuntu0.8                         deb          
 libgstreamer-plugins-base1.0-0                 1.24.2-1ubuntu0.8                         deb          
-libgstreamer-plugins-good1.0-0                 1.24.2-1ubuntu1.10                        deb          
+libgstreamer-plugins-good1.0-0                 1.24.2-1ubuntu1.11                        deb          
 libgstreamer1.0-0                              1.24.2-1ubuntu0.2                         deb          
 libgtk-3-0t64                                  3.24.41-4ubuntu1.3                        deb          
 libgtk-3-common                                3.24.41-4ubuntu1.3                        deb          
@@ -428,7 +428,7 @@ libxdamage1                                    1:1.1.6-1build1                  
 libxdmcp6                                      1:1.1.3-0ubuntu6                          deb          
 libxext6                                       2:1.3.4-1build2                           deb          
 libxfixes3                                     1:6.0.0-2build1                           deb          
-libxi6                                         2:1.8.1-1ubuntu0.1                        deb          
+libxi6                                         2:1.8.1-1ubuntu0.2                        deb          
 libxinerama1                                   2:1.1.4-3build1                           deb          
 libxkbcommon0                                  1.6.0-1build1                             deb          
 libxml2                                        2.9.14+dfsg-1.3ubuntu3.10                 deb          
@@ -469,6 +469,7 @@ systemd-dev                                    255.4-1ubuntu8.19                
 systemd-sysv                                   255.4-1ubuntu8.19                         deb          
 sysvinit-utils                                 3.08-6ubuntu3                             deb          
 tar                                            1.35+dfsg-3ubuntu0.4                      deb          
+tar                                            1.35+dfsg-3ubuntu0.5                      deb          
 tpm-udev                                       0.6ubuntu1                                deb          
 ubuntu-keyring                                 2023.11.28.1                              deb          
 ubuntu-mono                                    24.04-0ubuntu1                            deb          
