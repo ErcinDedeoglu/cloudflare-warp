@@ -1,11 +1,11 @@
 {
   "branch": "v1.0",
-  "build_number": 123,
-  "version": "v1.0.123",
+  "build_number": 124,
+  "version": "v1.0.124",
   "tags": [
     "v1",
     "v1.0",
-    "v1.0.123",
+    "v1.0.124",
     "latest"
   ]
 }
