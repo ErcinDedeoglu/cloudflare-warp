@@ -207,7 +207,7 @@ libcdparanoia0                                 3.10.2+debian-14build3           
 libcolord2                                     1.4.7-1build2                             deb          
 libcom-err2                                    1.47.0-2.4~exp1ubuntu4.1                  deb          
 libcrypt1                                      1:4.4.36-4build1                          deb          
-libcryptsetup12                                2:2.7.0-1ubuntu4.2                        deb          
+libcryptsetup12                                2:2.7.0-1ubuntu4.4                        deb          
 libcups2t64                                    2.4.7-1.2ubuntu7.17                       deb          
 libcurl3t64-gnutls                             8.5.0-2ubuntu10.18                        deb          
 libcurl4t64                                    8.5.0-2ubuntu10.18                        deb          
@@ -357,7 +357,7 @@ libsndfile1                                    1.2.2-1ubuntu5.24.04.3           
 libsoup-3.0-0                                  3.4.4-5ubuntu0.11                         deb          
 libsoup-3.0-common                             3.4.4-5ubuntu0.11                         deb          
 libspeex1                                      1.2.1-2ubuntu2.24.04.2                    deb          
-libsqlite3-0                                   3.45.1-1ubuntu2.12                        deb          
+libsqlite3-0                                   3.45.1-1ubuntu2.15                        deb          
 libss2                                         1.47.0-2.4~exp1ubuntu4.1                  deb          
 libssh-4                                       0.10.6-2ubuntu0.6                         deb          
 libssl3t64                                     3.0.13-0ubuntu3.18                        deb          
